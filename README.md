@@ -108,11 +108,11 @@ Until then, I’m learning, experimenting, and quietly constructing the foundati
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVvAkgWAEH-qWy3g3GGrwqPOYDp9iYiX8bNQ&s" alt="Fun Side" width="100%" style="border-radius: 10px;">
 </td>
 <td width="60%" valign="jutify">
-I grew up powered by imagination — cartoons like _Doraemon_ and universes like _Avengers_ didn’t just entertain me,  
+I grew up powered by imagination cartoons like Doraemon and universes like Avengers didn’t just entertain me,  
 they made me question everything: science, existence, and the limits of human creation.
 
 While college lectures drown in routine and an education system that kills curiosity,  
-these stories fuel my fire — they remind me why I started learning, building, and dreaming in the first place.
+these stories fuel my fire they remind me why I started learning, building, and dreaming in the first place.
 
 </td>
 </tr>
@@ -132,7 +132,7 @@ these stories fuel my fire — they remind me why I started learning, building, 
 - 🌐 [Portfolio – Coming Soon]
 - 💬 X : [@Dips_soumayan](https://x.com/Dips_soumayan)
 <!-- - 🐙 GitHub: [THE-SOUMODIPghoshOFFICIAL](https://github.com/THE-SOUMODIPghoshOFFICIAL) -->
-- 🧠 [LinkedIn: Comming soon]
+ 🧠 [LinkedIn: Comming soon]
 
 </td>
 </tr>
@@ -141,7 +141,7 @@ these stories fuel my fire — they remind me why I started learning, building, 
 
 > “Knowledge without creation is noise.  
 >  Creation without vision is chaos.  
->  But when vision meets creation — that’s revolution.”
+>  But when vision meets creation that’s revolution.”
 
 — _Soumodip Ghosh_
 
