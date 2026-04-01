@@ -8,8 +8,8 @@
 
 I’m a **Computer Science & Engineering** student from India, walking the path from a **C beginner** to a **Full-Stack Developer, App Creator, and Future Tech Founder.**
 
-I believe knowledge is power — and creation is revolution.  
-From drawing art on paper to writing code that builds worlds — I’m shaping my vision step by step.
+I believe knowledge is power and creation is revolution.  
+From drawing art on paper to writing code that builds worlds I’m shaping my vision step by step.
 
 ---
 
@@ -22,12 +22,12 @@ From drawing art on paper to writing code that builds worlds — I’m shaping m
 </td>
 <td width="60%" valign="justify">
 
-> “Some visions are not meant to be spoken — they are meant to be built.”
+> “Some visions are not meant to be spoken...they are meant to be built.”
 
-There’s something I’m working toward — something that connects everything I learn, create, and imagine.  
+There’s something I’m working toward something that connects everything I learn, create, and imagine.  
 For now, it stays behind the curtain.
 
-When the time comes — when the idea becomes real enough to change a small corner of the world —  
+When the time comes when the idea becomes real enough to change a small corner of the world,  
 this space will reveal what it truly means.
 
 Until then, I’m learning, experimenting, and quietly constructing the foundation.
