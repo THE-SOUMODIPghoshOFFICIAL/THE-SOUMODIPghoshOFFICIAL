@@ -4,7 +4,7 @@
   <img src="https://img.freepik.com/free-photo/reflection-from-laptop-glasses-dark-background_169016-63214.jpg?semt=ais_hybrid&w=740&q=80" alt="Banner" width="100%" style="border-radius: 12px;">
 </p>
 
-###  a.k.a. Electronicus | BROCCOLI | The Architect of OCTOPUS 
+###  a.k.a.  BROCCOLI | The Architect of OCTOPUS 
 
 I’m a **Computer Science & Engineering** student from India, walking the path from a **C beginner** to a **Full-Stack Developer, App Creator, and Future Tech Founder.**
 
