@@ -1,10 +1,10 @@
-# 👋 Hey, I’m Soumodip Ghosh
+#  Hey, I’m Soumodip Ghosh
 
 <p align="center">
   <img src="https://img.freepik.com/free-photo/reflection-from-laptop-glasses-dark-background_169016-63214.jpg?semt=ais_hybrid&w=740&q=80" alt="Banner" width="100%" style="border-radius: 12px;">
 </p>
 
-### ⚡ a.k.a. Electronicus | BROCCOLI | The Architect of OCTOPUS 🧠
+###  a.k.a. Electronicus | BROCCOLI | The Architect of OCTOPUS 
 
 I’m a **Computer Science & Engineering** student from India, walking the path from a **C beginner** to a **Full-Stack Developer, App Creator, and Future Tech Founder.**
 
@@ -13,7 +13,7 @@ From drawing art on paper to writing code that builds worlds I’m shaping my vi
 
 ---
 
-## 🧩 The Vision: PROJECT **\*\*\*\*** 🐙
+##  The Vision: PROJECT **\*\*\*\*** 
 
 <table>
 <tr>
@@ -38,7 +38,7 @@ Until then, I’m learning, experimenting, and quietly constructing the foundati
 
 ---
 
-## 🧠 What I’m Learning Now
+##  What I’m Learning Now
 
 <table>
 <tr>
@@ -59,7 +59,7 @@ Until then, I’m learning, experimenting, and quietly constructing the foundati
 
 ---
 
-## 💼 My Next Milestones
+##  My Next Milestones
 
 <table>
 <tr>
@@ -78,7 +78,7 @@ Until then, I’m learning, experimenting, and quietly constructing the foundati
 </tr>
 </table>
 
-## 🛠️ Languages & Tools
+##  Languages & Tools
 
 <p align="center">
   <img src="https://m.media-amazon.com/images/I/91TCesaFUTL.jpg" 
@@ -98,7 +98,7 @@ Until then, I’m learning, experimenting, and quietly constructing the foundati
 
 ---
 
-## 🧩 Fun Side
+##  Fun Side
 
 🎨 Artist | ⚙️ Maker | 💡 Inventor | 🎮 Dreamer
 
@@ -120,7 +120,7 @@ these stories fuel my fire they remind me why I started learning, building, and 
 
 ---
 
-## 📫 Connect
+##  Connect
 
 <table>
 <tr>
@@ -132,7 +132,7 @@ these stories fuel my fire they remind me why I started learning, building, and 
 - 🌐 [Portfolio – Coming Soon]
 - 💬 X : [@Dips_soumayan](https://x.com/Dips_soumayan)
 <!-- - 🐙 GitHub: [THE-SOUMODIPghoshOFFICIAL](https://github.com/THE-SOUMODIPghoshOFFICIAL) -->
- 🧠 [LinkedIn: Comming soon]
+  [LinkedIn: Comming soon]
 
 </td>
 </tr>
@@ -150,7 +150,7 @@ these stories fuel my fire they remind me why I started learning, building, and 
   <img src="https://images.unsplash.com/photo-1510414148252-a2c44206f94b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bG9uZyUyMHJvYWR8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000"  height="130" width="900%" alt="divider">
 </p> -->
 <h1 align="center">
-  <font color="#00FFFF">🚀 EXPLORE THE REPOSITORY VAULT</font>
+  <font color="#00FFFF"> EXPLORE THE REPOSITORY VAULT</font>
 </h1>
 
 <h3 align="center">
