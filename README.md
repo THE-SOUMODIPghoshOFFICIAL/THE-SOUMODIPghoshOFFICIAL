@@ -43,7 +43,7 @@ Until then, I’m learning, experimenting, and quietly constructing the foundati
 <table>
 <tr>
 <td width="40%">
-  <img src="https://www.bairesdev.com/blog/programming-languages-business-should-use/" alt="Learning Illustration" width="100%" style="border-radius: 10px;">
+  <img src="https://www.facebook.com/zakiinfodz/videos/every-programming-language-explained-in-12-minutes-programming-coding-programmin/28094908676869658/" alt="Learning Illustration" width="100%" style="border-radius: 10px;">
 </td>
 <td width="60%" valign="justify">
 
