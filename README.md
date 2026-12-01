@@ -38,8 +38,7 @@ Until then, I’m learning, experimenting, and quietly constructing the foundati
 
 ---
 <!-- 
-##  What I’m Learning Now -->
-
+##  What I’m Learning Now 
 <table>
 <tr>
 <td width="40%">
@@ -56,7 +55,7 @@ Until then, I’m learning, experimenting, and quietly constructing the foundati
 </td>
 </tr>
 </table>
-
+-->
 ---
 
 ##  My Next Milestones
