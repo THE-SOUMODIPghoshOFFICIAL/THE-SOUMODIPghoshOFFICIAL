@@ -37,8 +37,8 @@ Until then, I’m learning, experimenting, and quietly constructing the foundati
 </table>
 
 ---
-
-##  What I’m Learning Now
+<!-- 
+##  What I’m Learning Now -->
 
 <table>
 <tr>
